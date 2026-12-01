@@ -11,3 +11,9 @@ variable "ssl_policy" {}
 variable "route53" {}
 variable "hosted_zone" {}
 variable "acm_cert_id" {}
+
+variable "ingress_cidrs" {
+  description = "CIDRs allowed to reach the ALB on 80/443"
+  type        = list(string)
+  default     = ["0.0.0.0/0"]
+}
